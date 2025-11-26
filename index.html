@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>IRCTC Registration</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+        }
+        .box {
+            width: 350px;
+            background: white;
+            padding: 20px;
+            margin: 40px auto;
+            border-radius: 8px;
+            box-shadow: 0 0 10px #ccc;
+        }
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin: 6px 0;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #0078d7;
+            color: white;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+    <h2>IRCTC Registration</h2>
+
+    <form>
+        <label>Username</label>
+        <input type="text" maxlength="20" required>
+
+        <label>Password</label>
+        <input type="password" pattern="[A-Z][A-Za-z0-9@#$%^&+=]{1,14}" required
+               title="Start with capital letter, special characters allowed up to 15">
+
+        <label>Email</label>
+        <input type="email" required>
+
+        <label>Mobile Number</label>
+        <input type="text" maxlength="10" pattern="[0-9]{10}" required>
+
+        <label>Gender</label>
+        <select required>
+            <option>Select</option>
+            <option>Male</option>
+            <option>Female</option>
+        </select>
+
+        <label>Date of Birth</label>
+        <input type="date" required>
+
+        <button type="submit">Register</button>
+    </form>
+</div>
+
+</body>
+</html>
